@@ -33,37 +33,128 @@
 
 // How the LinkedList works
 // The LinkedList stores its elements in "containers." The list has a link to the first container and each container has a link to the next container in the list. To add an element to the list, the element is placed into a new container and that container is linked to one of the other containers in the list.
+// import java.util.*;
+
+// //LinkedList
+
+// public class Data{
+//     public static void main(String[] args)
+//     {
+//         LinkedList<String> cars = new LinkedList<String>();
+//         // cars.add("Hunter 350");
+//         // cars.add("Honda RS");
+//         // cars.add("BMW ");
+//         // cars.add("Triump speed 400T");
+//         // // System.out.println(cars);
+//         // cars.addFirst("BMW");
+//         // cars.set(2,"Audi");
+//         // cars.addLast("Mercedes");
+//         // System.out.println(cars);
+//         // System.out.println(cars.getFirst());
+//         // System.out.println(cars.getLast());
+//         //  System.out.println(cars.size());
+
+//         LinkedList<Integer> a =  new LinkedList<Integer>();
+//         a.add(1);
+//         a.add(7);
+//         a.add(9);
+//         a.add(4);
+//         // Collections.sort(a);
+        
+//         for(int i:a){
+//             System.out.println(i);
+//         }
+        
+        
+//     }
+// }
+
 import java.util.*;
 
-//LinkedList
-
-public class Data{
+public class Data
+{
     public static void main(String[] args)
     {
-        LinkedList<String> cars = new LinkedList<String>();
-        // cars.add("Hunter 350");
+        // HashSet<String> cars = new HashSet<>();
         // cars.add("Honda RS");
-        // cars.add("BMW ");
-        // cars.add("Triump speed 400T");
-        // // System.out.println(cars);
-        // cars.addFirst("BMW");
-        // cars.set(2,"Audi");
-        // cars.addLast("Mercedes");
-        // System.out.println(cars);
-        // System.out.println(cars.getFirst());
-        // System.out.println(cars.getLast());
-        //  System.out.println(cars.size());
+        // cars.add("CBRS 350");
+        // cars.add("triump 400");
+        // cars.add("Hunter 350");
+        // cars.add("Ronin");
 
-        LinkedList<Integer> a =  new LinkedList<Integer>();
-        a.add(1);
-        a.add(7);
-        a.add(9);
-        a.add(4);
-        Collections.sort(a);
-        for(int i:a){
-            System.out.println(i);
-        }
-        
-        
+
+        // System.out.println(cars);
+        // HashSet<Integer> a  =  new HashSet<>();
+        // a.add(200);
+        // a.add(300);
+        // a.add(400);
+        // a.add(600);
+        // a.add(900);
+        // a.add(200);
+        // System.out.println(a);
+        // System.out.println(a.contains(400));
+        // System.out.println(a.size());
+        // // for(String i :cars)
+        // // {
+        // //     System.out.println(cars);
+        // // }
+
+        //Treeset
+
+        // TreeSet<Integer> a  =  new TreeSet<Integer>();
+        // a.add(200);
+        // a.add(350);
+        // a.add(100);
+        // a.add(500);
+        // a.add(700);
+        // System.out.println(a);
+        // System.out.println(a.contains(200));
+        // a.remove(350);
+        // System.out.println(a);
+        // System.out.println(a.size());
+        // for(int i:a)
+        // {
+        //     System.out.println(i);
+        // }
+     
+     //LinekedHashSet preserves the insertion order
+    // LinkedHashSet<Integer> a  =  new LinkedHashSet<Integer>();
+    //     a.add(200);
+    //     a.add(350);
+    //     a.add(100);
+    //     a.add(500);
+    //     a.add(700);
+    //     System.out.println(a);
+    //     System.out.println(a.contains(200));
+    //     a.remove(350);
+    //     System.out.println(a);
+    //     System.out.println(a.size());
+    //     for(int i:a)
+    //     {
+    //         System.out.println(i);
+    //     }
+
+    HashMap<Integer , String> s = new HashMap<Integer , String>();
+    s.put(1 , "Honda rs");
+    s.put(2,"Hunter 350");
+    s.put(3,"Mazda");
+    s.put(4 , "RS");
+    s.put(5,"Scorpio N");
+    System.out.println(s);
+    System.out.println(s.get(5));
+    // System.out.println(s.get("RS"));
+    System.out.println(s.size());
+    for(int i:s.keySet())
+    {
+    System.out.println(i);
+    }
+     for(String i:s.values())
+    {
+    System.out.println(i);
+    }
+
+    
+
+
     }
 }
