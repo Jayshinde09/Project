@@ -134,24 +134,24 @@ public class Data
     //         System.out.println(i);
     //     }
 
-    HashMap<Integer , String> s = new HashMap<Integer , String>();
-    s.put(1 , "Honda rs");
-    s.put(2,"Hunter 350");
-    s.put(7,"Mazda");
-    s.put(4 , "RS");
-    s.put(5,"Scorpio N");
-    System.out.println(s);
-    System.out.println(s.get(5));
-    // System.out.println(s.get("RS"));
-    System.out.println(s.size());
-    for(int i:s.keySet())
-    {
-    System.out.println(i);
-    }
-     for(String i:s.values())
-    {
-    System.out.println(i);
-    }
+    // HashMap<Integer , String> s = new HashMap<Integer , String>();
+    // s.put(1 , "Honda rs");
+    // s.put(2,"Hunter 350");
+    // s.put(7,"Mazda");
+    // s.put(4 , "RS");
+    // s.put(5,"Scorpio N");
+    // System.out.println(s);
+    // System.out.println(s.get(5));
+    // // System.out.println(s.get("RS"));
+    // System.out.println(s.size());
+    // for(int i:s.keySet())
+    // {
+    // System.out.println(i);
+    // }
+    //  for(String i:s.values())
+    // {
+    // System.out.println(i);
+    // }
    
 //    TreeMap<Integer , String> s = new TreeMap<Integer , String>();
 //     s.put(1 , "Honda rs");
@@ -172,7 +172,42 @@ public class Data
 //     System.out.println(i);
 //     }
 
+    // LinkedHashMap<Integer , String> s = new LinkedHashMap<>();
+    // s.put(1,"Mazda");
+    // s.put(2,"Honda RS");
+    // s.put(3,"Hunter 350");
+    // s.put(4 , "Bullet");
+    // s.put(5,"Triump speed 400");
+    // System.out.println(s.size());
+    // System.out.println(s.get(3));
+    // System.out.println(s);
 
+    ArrayList<String> s = new ArrayList<String>();
+    s.add("Honda rs");
+    s.add("Hunter 350");
+    s.add("Bullet");
+    s.add("triump speed 400");
+    Iterator<String> it = s.iterator();
+    // System.out.println(it.next());
+    // while(it.hasNext())
+    // {
+    //      System.out.println(it.next());
+    // }
+
+    // Collections.sort(s);
+    // int index = Collections.binarySearch(s, "triump speed 400");
+    // System.out.println(index);
+    // System.out.println(Collections.max(s));
+    // System.out.println(Collections.min(s));
+    Collections.shuffle(s);
+    // Collections.frequency(s);
+    System.out.println(s);
+    //  System.out.println(Collections.frequency("Bullet"));
+
+
+  
+    
+    
 
     
 
